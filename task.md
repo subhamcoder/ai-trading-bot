@@ -1,0 +1,32 @@
+# Elite Trading Signal Bot Tasks
+
+- [ ] Project Initialization
+    - [/] Create task.md
+    - [x] Create implementation_plan.md
+    - [x] Create architecture.md
+    - [x] Create scope_and_roadmap.md
+    - [ ] Set up `trading_bot` project structure
+- [ ] Database & Persistence
+    - [ ] Set up SQLite with SQLAlchemy
+    - [ ] Create `Signal` and `Analytics` models
+- [ ] MT5 Connectivity & Data
+    - [ ] Implement MT5 connection tools
+    - [ ] Create data fetching module (multi-asset)
+- [ ] Elite Intelligence & Optimization
+    - [ ] Build **Volume/Liquidity** analysis tools (RVOL)
+    - [ ] Implement **Candlestick Pattern** recognition logic
+    - [ ] Implement **Correlation IQ** (DXY/Yields) for Gold/Forex
+    - [ ] Implement **Trap/Fakeout** detection logic
+    - [ ] Build **Backtesting Engine** for indicator optimization
+- [ ] PydanticAI Agentic Core
+    - [ ] Implement `MarketPsychologistAgent` (Sentiment & Trends)
+    - [ ] Implement `TrapAnalystAgent` (Fakeouts & Liquidity)
+- [ ] Interactive Analysts Chat
+    - [ ] Build Telegram command bridge for "Ask the Analyst" logic
+- [ ] Performance Tracking Layer
+    - [ ] Implement background Win/Loss monitor
+    - [ ] Create performance reporting logic
+    - [ ] Build **Real-time Signal Result** notification for Telegram
+- [ ] Cognitive Memory & Learning
+    - [ ] Implement `PostMortemLearnerAgent`
+    - [ ] Create `LessonStore` (SQLite/JSON)
